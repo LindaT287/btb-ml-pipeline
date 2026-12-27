@@ -1,0 +1,19 @@
+# Data — never commit. Download with scripts/download_data.py
+data/
+*.h5ad
+*.mtx
+*.mtx.gz
+*.zip
+*.tar
+
+# Python
+.venv/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# OS
+.DS_Store
+
+# backups
+*.bak
